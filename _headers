@@ -1,0 +1,13 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: no-referrer
+/sw.js
+  Cache-Control: no-cache
+/build.json
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/phone-boot.js
+  Cache-Control: no-cache
+/pack/*
+  Cache-Control: no-cache
